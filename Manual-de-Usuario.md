@@ -17,27 +17,44 @@ Antes de poder abrir la aplicación lo primero que tienes que hacer es leer el [
 
 Una vez leído el Readme lo que hay que hacer a continuación es clonar el repositorio de gitHub, para ello primero sitúese en la pantalla principal del repositorio y de click en el botón verde que dice code, se le va a desplegar el menú, copie la dirección del repositorio.
 
-![alt](url) 
+<img width="1867" height="962" alt="image1" src="https://github.com/user-attachments/assets/ece94a35-a6d9-4165-ad76-4b8fdf0aa58e" />
 
 Con la dirección copiada vaya a su escritorio y busque en la barra de búsqueda cmd, con la consola de comandos abierta sigue los siguientes pasos para clonar el repositorio.
 
  * cd desktop
  * git clone https://github.com/KevinJo28/Proyecto-2-arbol-genealogico.git
 
-![alt](url)
+<img width="982" height="512" alt="image2" src="https://github.com/user-attachments/assets/13c6acd1-ba86-4639-9e22-edecdb032bf8" />
 
 Una vez se termine de clonar el repositorio en su escritorio va a aparecer una carpeta con el nombre `Proyecto-2-arbol-genealogico` ábrala y ejecute el proyecto dando doble click en el ejecutable con el nombre `Proyecto2_Datos_I`.
 
-![alt](url) ![alt](url)
 
+<img width="102" height="80" alt="image3" src="https://github.com/user-attachments/assets/44c722b0-c187-42af-ad42-b61aced902ab" />
+<img width="642" height="285" alt="image4" src="https://github.com/user-attachments/assets/f0470d0f-f5f4-4802-9b77-6087158380e3" />
 
 Se le va a abrir el visual studio (Recuerde tenerlo instalado recomendamos la versión 2022 o superior para ejecutar el proyecto), presione el botón con la flecha verde para empezar a correr la aplicación. Espere a que se le compile el proyecto esto puede tardar unos segundos.
 
-![alt](url)
+<img width="1920" height="1080" alt="image5" src="https://github.com/user-attachments/assets/2812beda-4a27-4f1b-b771-70a14de3d651" />
+
 
 Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para mayor comodidad sugerimos maximizar la ventana.
 
+<img width="987" height="541" alt="iamge6" src="https://github.com/user-attachments/assets/591e2737-cb9d-4835-ad5e-975d511046b5" />
+
+
+## Agregar y editar miembros del árbol genealógico.
+
+Con la aplicación ejecutada ahora aprenderá a añadir y editar miembros de su familia. Para ello primero debe situarse en la venta principal a la cual puede llegar haciendo click en la casa ubicada a un costado izquierdo en el menú lateral. 
+
 ![alt](url)
+
+Seguidamente presione el botón verde que dice `agregar ` en la esquina inferior derecha.
+
+![alt](url)
+
+Podrá observar un formulario como el mostrado en la imagen. En este formulario tendrá que colocar la información del familiar que va a ingresar. Nombre, Edad, Dirección en coordenadas, Fecha de nacimiento y imagen, para la imagen arrastre una imagen de su computadora hasta el cuadro que dice arrastra aquí una imagen. (solo se permiten imagenes .png .jpg .jpeg y .bmp)
  
+
+
 
 
