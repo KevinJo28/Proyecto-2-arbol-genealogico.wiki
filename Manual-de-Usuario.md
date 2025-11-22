@@ -17,6 +17,8 @@ Esperamos que este documento le sirva como guía completa para aprovechar todas 
 
 Antes de poder abrir la aplicación lo primero que tienes que hacer es leer el [Readme](https://github.com/KevinJo28/Proyecto-2-arbol-genealogico/blob/main/README.md) para poder saber todas las especificaciones necesarias y requerimientos que usted necesitara para ejecutar el programa.
 
-Una vez leído el Readme lo que hay que hacer a continuación es clonar el repositorio de gitHub
+Una vez leído el Readme lo que hay que hacer a continuación es clonar el repositorio de gitHub, para ello primero sitúese en la pantalla principal del repositorio y de click en el botón verde que dice code, se le va a desplegar el menú copie la dirección del repositorio.
+
+![alt](url) 
 
 
