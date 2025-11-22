@@ -4,11 +4,17 @@ Nuestro objetivo principal con la creación de la aplicación es permitir a los 
 
 ## En este manual encontrará instrucciones detalladas para:
 
-1. Instalar y ejecutar la aplicación.
-2. Agregar y editar miembros del árbol genealógico.
-3. Visualizar el mapa interactivo con ubicaciones y fotografías.
-4. Visualizar el árbol genealogía en forma jerárquica.  
-5. Visualizar estadísticas sobre distancias entre familiares.
+ 1. Instalar y ejecutar la aplicación.
+ 2. Agregar y editar miembros del árbol genealógico.
+ 3. Visualizar el mapa interactivo con ubicaciones y fotografías.
+ 4. Visualizar el árbol genealogía en forma jerárquica.  
+ 5. Visualizar estadísticas sobre distancias entre familiares.
 
 
-Esperamos que este documento le sirva como guía completa para aprovechar todas las funcionalidades de la aplicación de forma sencilla y eficiente.
+Esperamos que este documento le sirva como guía completa para aprovechar todas las funcionalidades de la aplicación de forma sencilla.
+
+## Instalar y ejecutar la aplicación.
+
+Antes de poder abrir la aplicación lo primero que tienes que hacer es leer el Readme para poder saber todas las especificaciones necesarias y requerimientos que usted necesitara para ejecutar el programa 
+
+
