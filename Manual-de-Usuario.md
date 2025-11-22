@@ -79,8 +79,30 @@ Para poder editar un familiar solamente debe darle click en el botón editar y l
 ***
 
  
-## Visualizar el mapa interactivo con ubicaciones y fotografías.
+## Visualizar el mapa interactivo con ubicaciones y fotografías
 
 Seguidamente para poder observar el mapa interactivo solo debe hacer click en el icono del mapa en el menú lateral izquierdo. Al hacer click podrá observar el mapa, cada uno de los miembros de la familia saldrán en el mapa según sus coordenadas. Para poder ver la distancia de un miembro a otro solo haga click en la imagen de un miembro y podrá ver la estadísticas en el cuadro al costado derecho.
 
 <img width="1000" height="500" alt="image12" src="https://github.com/user-attachments/assets/5c46b928-8b03-4733-9bc3-c9f23254f9bd" />
+
+
+***
+
+
+## Visualizar el árbol genealogía en forma jerárquica
+
+Ahora para poder ver el árbol genealogía en forma jerárquica es muy sencillo solo tiene que darle click al icono del árbol en el menú lateral izquierdo y podrás observar rápidamente a los miembros de la familia pero en forma jerárquica.
+
+<img width="1500" height="500" alt="image13" src="https://github.com/user-attachments/assets/86c28e3f-2079-4b2d-9486-3184717bbe55" />
+
+
+***
+
+
+## Visualizar estadísticas sobre distancias entre familiares
+
+Para finalizar para poder observar las estadísticas igualmente solo deberá dar click al icono con barras de estadística. Posteriormente podrá observar las estadísticas, esto únicamente si ha agregado al menos dos miembros.
+
+<img width="1500" height="500" alt="image14" src="https://github.com/user-attachments/assets/d0e9b8b7-8683-499d-bdb7-7f3c4f1200fc" />
+
+
