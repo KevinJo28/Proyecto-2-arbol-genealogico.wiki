@@ -1,4 +1,4 @@
-Bienvenido al manual de usuario de la aplicación `Árbol Genealógico`, desarrollada como parte del Proyecto 2 del curso `CE1103 Algoritmos y Estructuras de Datos I`. Esta manual ha sido diseñada para facilitar el uso de la aplicación, para poder gestionar y visualizar su propio árbol genealógicos mediante una interfaz intuitiva y funcionalidades avanzadas.
+Bienvenido al manual de usuario de la aplicación `Árbol Genealógico`, desarrollada como parte del Proyecto 2 del curso `CE1103 Algoritmos y Estructuras de Datos I`. Esta manual ha sido diseñada para facilitar el uso de la aplicación, con el aprenderá a gestionar y visualizar su propio árbol genealógicos mediante una interfaz intuitiva y funcionalidades avanzadas.
 
 ## En este manual encontrará instrucciones detalladas para:
 
