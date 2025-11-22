@@ -21,6 +21,25 @@ Una vez leído el Readme lo que hay que hacer a continuación es clonar el repos
 
 ![alt](url) 
 
-Con la dirección copiada vaya a su escritorio y de click derecha, 
+Con la dirección copiada vaya a su escritorio y busque en la barra de búsqueda cmd, con la consola de comandos abierta sigue los siguientes pasos para clonar el repositorio.
+
+ * cd desktop
+ * git clone https://github.com/KevinJo28/Proyecto-2-arbol-genealogico.git
+
+![alt](url)
+
+Una vez se termine de clonar el repositorio en su escritorio va a aparecer una carpeta con el nombre `Proyecto-2-arbol-genealogico` ábrala y ejecute el proyecto dando doble click en el ejecutable con el nombre `Proyecto2_Datos_I`.
+
+![alt](url) ![alt](url)
+
+
+Se le va a abrir el visual studio (Recuerde tenerlo instalado recomendamos la versión 2022 o superior para ejecutar el proyecto), presione el botón con la flecha verde para empezar a correr la aplicación. Espere a que se le compile el proyecto esto puede tardar unos segundos.
+
+![alt](url)
+
+Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para mayor comodidad sugerimos maximizar la ventana.
+
+![alt](url)
+ 
 
 
