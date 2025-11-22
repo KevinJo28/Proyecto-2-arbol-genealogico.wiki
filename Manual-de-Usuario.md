@@ -64,13 +64,14 @@ Posteriormente Podrá observar un formulario como el mostrado en la imagen. En e
 Cuando termine de completarlo presione el botón verde. Al presionar el botón podrá observar otro formulario pero con cajas desplegables, este formulario
 funciona para poder colocar el parentesco con alguna persona agregada posteriormente (al no haber agregado otra persona a la familia no podrá colocar nada) para finalizar donde dice `Yo` coloqué a la persona que le esta agregando el parentesco y finalice dando click en el botón. (Podra observar que ya agregamos otra persona para hacer más ágil la explicación).
 
-<img width="1500" height="500" alt="image9" src="https://github.com/user-attachments/assets/23f01640-62e2-46c1-bd21-1858423bb40b" />
-<img width="1500" height="500" alt="image10" src="https://github.com/user-attachments/assets/fe673f26-589b-4db9-b316-de7d6a7f5f35" />
+<img width="1000" height="500" alt="image9" src="https://github.com/user-attachments/assets/23f01640-62e2-46c1-bd21-1858423bb40b" />
+<img width="1000" height="500" alt="image10" src="https://github.com/user-attachments/assets/fe673f26-589b-4db9-b316-de7d6a7f5f35" />
 
 Después de esto podrá ver en la pantalla principal los miembros de su familia. 
 
 
 
+<img width="1000" height="500" alt="image11" src="https://github.com/user-attachments/assets/4e84b65b-a8ac-4f9b-9171-721dbce808d2" />
 
 
 
