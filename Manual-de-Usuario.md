@@ -83,4 +83,4 @@ Para poder editar un familiar solamente debe darle click en el botón editar y l
 
 Seguidamente para poder observar el mapa interactivo solo debe hacer click en el icono del mapa en el menú lateral izquierdo. Al hacer click podrá observar el mapa, cada uno de los miembros de la familia saldrán en el mapa según sus coordenadas. Para poder ver la distancia de un miembro a otro solo haga click en la imagen de un miembro y podrá ver la estadísticas en el cuadro al costado derecho.
 
-<img width="500" height="400" alt="image12" src="https://github.com/user-attachments/assets/5c46b928-8b03-4733-9bc3-c9f23254f9bd" />
+<img width="1000" height="500" alt="image12" src="https://github.com/user-attachments/assets/5c46b928-8b03-4733-9bc3-c9f23254f9bd" />
