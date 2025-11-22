@@ -1,4 +1,4 @@
-## Bienvenido al manual de usuario de la aplicación Árbol Genealógico, desarrollada como parte del Proyecto 2 del curso CE1103 Algoritmos y Estructuras de Datos I. Esta herramienta ha sido diseñada para facilitar la creación, gestión y visualización de árboles genealógicos mediante una interfaz intuitiva y funcionalidades avanzadas.
+Bienvenido al manual de usuario de la aplicación Árbol Genealógico, desarrollada como parte del Proyecto 2 del curso CE1103 Algoritmos y Estructuras de Datos I. Esta herramienta ha sido diseñada para facilitar la creación, gestión y visualización de árboles genealógicos mediante una interfaz intuitiva y funcionalidades avanzadas.
 
 Nuestro objetivo principal con la creación aplicación es permitir a los usuarios crear un linaje familiar de manera coherente, integrando datos esenciales de cada miembro y representando la información en un mapa interactivo y en un árbol jerárquico. Además, hemos integrado estadística importantes como, par de familiares que viven más lejos uno del otro, par de familiares que viven más cerca uno del otro y distancia promedio entre familiares. 
 
