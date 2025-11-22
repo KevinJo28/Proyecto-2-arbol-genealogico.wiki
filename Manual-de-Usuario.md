@@ -73,7 +73,7 @@ Después de esto podrá ver en la pantalla principal los miembros de su familia.
 
 <img width="1000" height="500" alt="image11" src="https://github.com/user-attachments/assets/4e84b65b-a8ac-4f9b-9171-721dbce808d2" />
 
-
+Para poder editar un familiar solamente debe darle click en el botón editar y le saldrá el formulario anterior donde usted podrá editar el parentesco de algún familiar. (**Recuerde que en `Yo `va la persona que va a editar**)
 
 
  
