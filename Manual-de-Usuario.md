@@ -43,9 +43,7 @@ Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para
 
 
 
-
-
-
+***
 
 
 
@@ -53,16 +51,17 @@ Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para
 
 Con la aplicación ejecutada ahora aprenderá a añadir y editar miembros de su familia. Para ello primero debe situarse en la venta principal a la cual puede llegar haciendo click en la casa ubicada a un costado izquierdo en el menú lateral. 
 
-
-<img width="1400" height="500" alt="image8" src="https://github.com/user-attachments/assets/ab3148ba-2627-4a52-a063-a3b575960d7c" />
-
-
 Seguidamente presione el botón verde que dice `agregar ` en la esquina inferior derecha.
+
+
+<img width="1920" height="1030" alt="image7" src="https://github.com/user-attachments/assets/c02c34a4-5656-4177-a48d-c333381c32d5" />
+
+Posteriormente Podrá observar un formulario como el mostrado en la imagen. En este formulario tendrá que colocar la información del familiar que va a ingresar. Nombre, Edad, Dirección en coordenadas, Fecha de nacimiento y imagen, para la imagen arrastre una imagen de su computadora hasta el cuadro que dice arrastra aquí una imagen. (solo se permiten imagenes .png .jpg .jpeg y .bmp)
 
 <img width="1400" height="500" alt="image7" src="https://github.com/user-attachments/assets/38c4680f-5046-43dc-8bea-665f90a0cd11" />
 
 
-Podrá observar un formulario como el mostrado en la imagen. En este formulario tendrá que colocar la información del familiar que va a ingresar. Nombre, Edad, Dirección en coordenadas, Fecha de nacimiento y imagen, para la imagen arrastre una imagen de su computadora hasta el cuadro que dice arrastra aquí una imagen. (solo se permiten imagenes .png .jpg .jpeg y .bmp)
+
 
 
 
