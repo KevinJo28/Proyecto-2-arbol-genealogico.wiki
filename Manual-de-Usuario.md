@@ -34,12 +34,12 @@ Una vez se termine de clonar el repositorio en su escritorio va a aparecer una c
 
 Se le va a abrir el visual studio (Recuerde tenerlo instalado recomendamos la versión 2022 o superior para ejecutar el proyecto), presione el botón con la flecha verde para empezar a correr la aplicación. Espere a que se le compile el proyecto esto puede tardar unos segundos.
 
-<img width="1920" height="1080" alt="image5" src="https://github.com/user-attachments/assets/2812beda-4a27-4f1b-b771-70a14de3d651" />
+<img width="1512" height="512" alt="image5" src="https://github.com/user-attachments/assets/2812beda-4a27-4f1b-b771-70a14de3d651" />
 
 
 Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para mayor comodidad sugerimos maximizar la ventana.
 
-<img width="987" height="541" alt="iamge6" src="https://github.com/user-attachments/assets/591e2737-cb9d-4835-ad5e-975d511046b5" />
+<img width="1512" height="512" alt="iamge6" src="https://github.com/user-attachments/assets/591e2737-cb9d-4835-ad5e-975d511046b5" />
 
 
 ## Agregar y editar miembros del árbol genealógico.
