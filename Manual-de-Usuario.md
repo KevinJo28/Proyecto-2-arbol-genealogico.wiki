@@ -11,7 +11,7 @@ Bienvenido al manual de usuario de la aplicación `Árbol Genealógico`, desarro
 
 Esperamos que este documento le sirva como guía completa para aprovechar todas las funcionalidades de la aplicación de forma sencilla.
 
-## Instalar y ejecutar la aplicación.
+## Instalar y ejecutar la aplicación
 
 Antes de poder abrir la aplicación lo primero que tienes que hacer es leer el [`Readme`](https://github.com/KevinJo28/Proyecto-2-arbol-genealogico/blob/main/README.md) para poder saber todas las especificaciones necesarias y requerimientos que usted necesitara para ejecutar el programa.
 
@@ -47,7 +47,7 @@ Ya con el proyecto compilada usted podrá ver la ventana de la aplicación, para
 
 
 
-## Agregar y editar miembros del árbol genealógico.
+## Agregar y editar miembros del árbol genealógico
 
 Con la aplicación ejecutada ahora aprenderá a añadir y editar miembros de su familia. Para ello primero debe situarse en la venta principal a la cual puede llegar haciendo click en la casa ubicada a un costado izquierdo en el menú lateral. 
 
@@ -76,8 +76,11 @@ Después de esto podrá ver en la pantalla principal los miembros de su familia.
 Para poder editar un familiar solamente debe darle click en el botón editar y le saldrá el formulario anterior donde usted podrá editar el parentesco de algún familiar. (**Recuerde que en `Yo `va la persona que va a editar**)
 
 
+***
+
  
+## Visualizar el mapa interactivo con ubicaciones y fotografías.
 
+Seguidamente para poder observar el mapa interactivo solo debe hacer click en el icono del mapa en el menú lateral izquierdo. Al hacer click podrá observar el mapa, cada uno de los miembros de la familia saldrán en el mapa según sus coordenadas. Para poder ver la distancia de un miembro a otro solo haga click en la imagen de un miembro y podrá ver la estadísticas en el cuadro al costado derecho.
 
-
-
+<img width="800" height="700" alt="image12" src="https://github.com/user-attachments/assets/5c46b928-8b03-4733-9bc3-c9f23254f9bd" />
