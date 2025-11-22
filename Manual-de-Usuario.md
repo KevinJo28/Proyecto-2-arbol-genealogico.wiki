@@ -17,7 +17,7 @@ Antes de poder abrir la aplicación lo primero que tienes que hacer es leer el [
 
 Una vez leído el Readme lo que hay que hacer a continuación es clonar el repositorio de gitHub, para ello primero sitúese en la pantalla principal del repositorio y de click en el botón verde que dice code, se le va a desplegar el menú, copie la dirección del repositorio.
 
-<img width="1867" height="962" alt="image1" src="https://github.com/user-attachments/assets/ece94a35-a6d9-4165-ad76-4b8fdf0aa58e" />
+<img width="512" height="512" alt="image1" src="https://github.com/user-attachments/assets/ece94a35-a6d9-4165-ad76-4b8fdf0aa58e" />
 
 Con la dirección copiada vaya a su escritorio y busque en la barra de búsqueda cmd, con la consola de comandos abierta sigue los siguientes pasos para clonar el repositorio.
 
