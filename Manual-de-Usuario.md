@@ -24,7 +24,7 @@ Con la dirección copiada vaya a su escritorio y busque en la barra de búsqueda
  * cd desktop
  * git clone https://github.com/KevinJo28/Proyecto-2-arbol-genealogico.git
 
-<img width="982" height="512" alt="image2" src="https://github.com/user-attachments/assets/13c6acd1-ba86-4639-9e22-edecdb032bf8" />
+<img width="1182" height="512" alt="image2" src="https://github.com/user-attachments/assets/13c6acd1-ba86-4639-9e22-edecdb032bf8" />
 
 Una vez se termine de clonar el repositorio en su escritorio va a aparecer una carpeta con el nombre `Proyecto-2-arbol-genealogico` ábrala y ejecute el proyecto dando doble click en el ejecutable con el nombre `Proyecto2_Datos_I`.
 
