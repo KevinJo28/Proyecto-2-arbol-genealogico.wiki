@@ -61,6 +61,9 @@ Posteriormente Podrá observar un formulario como el mostrado en la imagen. En e
 
 <img width="1500" height="400" alt="image8" src="https://github.com/user-attachments/assets/5d58542c-bd58-4350-ba79-80a419b24995" />
 
+Cuando termine de completarlo presione el botón verde. Al presionar el botón podrá observar otro formulario pero con cajas desplegables, este formulario
+funciona para poder colocar el parentesco con alguna persona agregada posteriormente (al no haber agregado otra persona a la familia no podrá colocar nada) para finalizar donde dice yo coloqué a la que le esta agregando el parentesco y finaliza dando click en el botón. (Podra observar que ya agregamos otra persona para hacer más ágil la explicación).
+
 
 
 
