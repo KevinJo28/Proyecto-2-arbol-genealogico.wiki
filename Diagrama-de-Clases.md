@@ -1,7 +1,7 @@
 ```mermaid
 classDiagram
 
-    %% NÚCLEO - GRAFO Y NODOS
+    
     class Grafo {
         -Dictionary~int, PersonNode~ people
         +IEnumerable~PersonNode~ PeopleRedOnly
@@ -27,7 +27,7 @@ classDiagram
         +Informacion() void
     }
 
-    %% PERSISTENCIA - DTOs
+    
     class PersonDto {
         +int Id
         +string FullName
@@ -44,7 +44,7 @@ classDiagram
         +List~PersonDto~ People
     }
 
-    %% PERSISTENCIA - SERVICIOS
+    
     class FamilyJsonRepository {
         -string FilePath
         +LoadFamily() Grafo
@@ -56,7 +56,7 @@ classDiagram
         +FromDto(familyDto) Grafo
     }
 
-    %% APLICACIÓN PRINCIPAL
+    
     class App {
         +Grafo Family
         +OnStartup(e) void
@@ -70,7 +70,7 @@ classDiagram
         -Imagen_Click(sender, e) void
     }
 
-    %% UTILIDADES
+    
     class MapBounds {
         +MinX double
         +MaxX double
@@ -85,7 +85,7 @@ classDiagram
         +IconProperty DependencyProperty
     }
 
-    %% PÁGINA 1 - MAPA
+    
     class Page1 {
         -PersonNode _selectedPerson
         -double _distancesFontSize
@@ -100,7 +100,7 @@ classDiagram
         -DibujarLineas(origen) void
     }
 
-    %% PÁGINA 2 - ÁRBOL GENEALÓGICO
+    
     class Page2 {
         -Grafo _family
         -Canvas _treeCanvas
@@ -119,7 +119,7 @@ classDiagram
         +GenerarKey(p1, p2) string
     }
 
-    %% PÁGINA 3 - ESTADÍSTICAS
+    
     class Page3 {
         +Page3()
         -Page3_Loaded(sender, e) void
@@ -127,7 +127,7 @@ classDiagram
         -TryGetCoords(person, x, y) bool
     }
 
-    %% PÁGINA 4 - FORMULARIO NUEVA PERSONA
+    
     class Page4 {
         -BitmapImage bitmapGlobal
         -string imagePathGlobal
@@ -139,7 +139,7 @@ classDiagram
         -NextPage(sender, e) void
     }
 
-    %% PÁGINA 5 - ASIGNAR RELACIONES
+    
     class Page5 {
         +Page5()
         -TextBox_TextChanged(sender, e) void
@@ -148,7 +148,7 @@ classDiagram
         +FillCombo() void
     }
 
-    %% PÁGINA 6 - LISTA DE PERSONAS
+    
     class Page6 {
         +Page6()
         +RefreshGrafo() void
@@ -157,7 +157,7 @@ classDiagram
         +BtnEditar(sender, e) void
     }
 
-    %% RELACIONES DEL MODELO
+    
     Grafo *-- PersonNode
 
     %% RELACIONES DE PERSISTENCIA
@@ -166,13 +166,13 @@ classDiagram
     GraphMapper ..> Grafo
     GraphMapper ..> FamilyDto
 
-    %% RELACIONES DE APLICACIÓN
+    
     App *-- Grafo
     App ..> FamilyJsonRepository
     MainWindow ..> Grafo
     MainWindow ..> NavButton
 
-    %% RELACIONES DE PÁGINAS CON GRAFO
+    
     Page1 ..> Grafo
     Page2 ..> Grafo
     Page3 ..> Grafo
@@ -180,7 +180,7 @@ classDiagram
     Page5 ..> Grafo
     Page6 ..> Grafo
 
-    %% RELACIONES CON UTILIDADES
+    
     Page1 ..> MapBounds
     Page3 ..> MapBounds
     Page4 ..> MapBounds
